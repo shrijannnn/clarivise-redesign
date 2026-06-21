@@ -1,0 +1,122 @@
+.testimonials {
+    background: #000f3d;
+    padding: 120px 10%;
+    color: white;
+  }
+  
+  .testimonial-header {
+    text-align: center;
+    margin-bottom: 80px;
+  }
+  
+  .testimonial-header span {
+    color: #7c3aed;
+    letter-spacing: 2px;
+    font-weight: 600;
+  }
+  
+  .testimonial-header h2 {
+    font-size: 3rem;
+    margin-top: 20px;
+  }
+  
+  .testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+  }
+  
+  .testimonial-card {
+    background: #0b204f;
+    padding: 40px;
+    border-radius: 20px;
+  }
+  
+  .testimonial-card p {
+    color: #c5cad8;
+    line-height: 1.8;
+    margin-bottom: 25px;
+  }
+  
+  .testimonial-card h4 {
+    margin-bottom: 8px;
+  }
+  
+  .testimonial-card span {
+    color: #7c3aed;
+  }
+
+  .testimonial-card {
+    transition: all 0.3s ease;
+  }
+  
+  .testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+  }
+
+  .quote-icon {
+    font-size: 2rem;
+    color: #8b5cf6;
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  .testimonial-card {
+    transition: all 0.3s ease;
+  }
+  
+  .testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+  }
+
+  .testimonials h2 {
+    text-align: center;
+    font-size: 4rem;
+    margin-bottom: 80px;
+  }
+  
+  .testimonials h2 span {
+    color: #8b5cf6;
+  }
+  
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+  
+  .testimonial-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(139,92,246,0.15);
+    padding: 40px;
+    border-radius: 20px;
+    min-height: 260px;
+  }
+  
+  .quote {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    font-style: italic;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 50px;
+  }
+  
+  .client-info h4 {
+    color: #8b5cf6;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+  }
+  
+  .client-info span {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+  }
+  
+  @media (max-width: 768px) {
+    .testimonials-grid {
+      grid-template-columns: 1fr;
+    }
+  }

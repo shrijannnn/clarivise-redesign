@@ -1,0 +1,118 @@
+.contact {
+    padding: 120px 8%;
+    background: #050b3f;
+    color: white;
+  }
+  
+  .contact-container {
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  
+  .contact-left {
+    background: rgba(255,255,255,0.03);
+    padding: 60px;
+    border-radius: 30px;
+  }
+  
+  .contact-left h2 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 30px;
+  }
+  
+  .contact-left span {
+    color: #8b5cf6;
+  }
+  
+  .contact-left p {
+    font-size: 1.4rem;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 50px;
+  }
+  
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.1rem;
+  }
+  
+  .contact-item svg {
+    color: #8b5cf6;
+    font-size: 1.5rem;
+  }
+  
+  .contact-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.8);
+  }
+  
+  .form-group input,
+  .form-group textarea {
+    background: transparent;
+    border: 1px solid rgba(139,92,246,0.3);
+    border-radius: 12px;
+    padding: 18px;
+    color: white;
+    font-size: 1rem;
+  }
+  
+  .full-width {
+    grid-column: span 2;
+  }
+  
+  .send-btn {
+    grid-column: span 2;
+    padding: 20px;
+    border: none;
+    border-radius: 14px;
+    background: #8b5cf6;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .send-btn:hover {
+    transform: translateY(-3px);
+  }
+  
+  @media (max-width: 900px) {
+    .contact-container {
+      grid-template-columns: 1fr;
+    }
+  
+    .contact-right {
+      grid-template-columns: 1fr;
+    }
+  
+    .full-width,
+    .send-btn {
+      grid-column: span 1;
+    }
+  }
